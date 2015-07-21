@@ -50,28 +50,31 @@ By default the Module provides an alias `Get-INI` for the function.
 This section uses these two INI files:
 
 --**FILE 1:** ftp_profile.ini--
-> [settings]
-> ;server address
-> server = ftp://contoso.com
-> ;Username
-> user = admin
-> ;Password
-> password = Password!
-> ;FTP Mode
-> mode = passive
+
+> [settings]  
+> ;server address  
+> server = ftp://contoso.com  
+> ;Username  
+> user = admin  
+> ;Password  
+> password = Password!  
+> ;FTP Mode  
+> mode = passive  
 
 --**FILE 2:** transfer.ini--
+
 > [upload]
-> files = index.html,styles.css,script.js
-> overwrite = true
-> source = c:\temp\website\
-> 
-> [download]
-> files = images/loading.gif,images/logo.png
-> destination = c:\temp\website
+> files = index.html,styles.css,script.js  
+> overwrite = true  
+> source = c:\temp\website\  
+>   
+> [download]  
+> files = images/loading.gif,images/logo.png  
+> destination = c:\temp\website  
 
 ### Example 1
 Get all data
+
     Get-ChildItem *.ini | Get-IniContent
 
 >      Name                           Value                                                  
@@ -82,6 +85,7 @@ Get all data
 
 ### Example 2
 Get data to connect to FTP from Example 1
+
     $ftpData = Get-ChildItem *.ini | Get-IniContent
     ($ftpData | ? {$_["settings"]})["settings"]
 
@@ -98,6 +102,7 @@ Get data to connect to FTP from Example 1
 
 ### Example 3
 Get data to connect to FTP
+
     $ftpData = Get-IniContent -FilePath "ftp_profile.ini"
     $ftpData["settings"]
 
@@ -114,6 +119,7 @@ Get data to connect to FTP
 
 ### Example 4
 Get data to connect to FTP ignoring comments
+
     $ftpData = Get-IniContent -FilePath "ftp_profile.ini" -IgnoreComments
     $ftpData["settings"]
 
@@ -125,9 +131,10 @@ Get data to connect to FTP ignoring comments
 >     mode                           passive
 
 ### Example 5
-Loop thought all file to be uploaded
-    $ftpTransfer = Get-IniContent -FilePath transfer.ini
-    $ftpTransfer["upload"]["files"].Split(",") | % {Write-Host "Upload: $_"}
+Loop through all file to be uploaded  
+
+      $ftpTransfer = Get-IniContent -FilePath transfer.ini
+      $ftpTransfer["upload"]["files"].Split(",") | % {Write-Host "Upload: $_"}
 
 >     Upload: index.html  
 >     Upload: styles.css  
