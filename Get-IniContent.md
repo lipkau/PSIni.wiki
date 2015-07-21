@@ -7,11 +7,11 @@
 	- [IgnoreComments](#ignorecomments)  
   + [Alias](#alias)  
   + [Examples](#examples)  
-    - [Example 1](#example1)  
-    - [Example 2](#example2)  
-    - [Example 3](#example3)  
-    - [Example 4](#example4)  
-    - [Example 5](#example5)  
+    - [Example 1](#example-1)  
+    - [Example 2](#example-2)  
+    - [Example 3](#example-3)  
+    - [Example 4](#example-4)  
+    - [Example 5](#example-5)  
 
 # Description
 _Lorem ipsum_
