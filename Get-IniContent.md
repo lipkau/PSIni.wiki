@@ -14,7 +14,21 @@
     - [Example 5: Loop through all file to be uploaded](#example-5)  
 
 # Description
-_Lorem ipsum_
+This function reads the content of a text file and returns a **HashTable**.
+
+> Up to version 1.1.0, the function returned  
+> `HashTable`  
+> Version 1.1.0 changed to  
+> `System.Collections.Specialized.OrderedDictionary`  
+> this change is aligned to PowerShell v2. The benefit is keeping the order of the imported keys.
+
+The function accepts multiple file paths. This will return an array of HashTables.
+This is illustrated in [Example 2: Get data to connect to FTP from Example 1](#example-2).
+
+* The section can be queried with `$iniData.keys`
+* The content of a section can be queried with `$iniData.SectionName` or `$iniData["SectionName"]`
+* The keys can be queried with `$iniData.SectionName.keys` or `$iniData["SectionName"]`
+* The value of a key can be queried with `$iniData.SectionName.Key` or `$iniData["SectionName"]["Key"]`
 
 # Usage
 ## Parameters
