@@ -7,11 +7,11 @@
 	- [IgnoreComments](#ignorecomments)  
   + [Alias](#alias)  
   + [Examples](#examples)  
-    - [Example 1](#example-1)  
-    - [Example 2](#example-2)  
-    - [Example 3](#example-3)  
-    - [Example 4](#example-4)  
-    - [Example 5](#example-5)  
+    - [Example 1: Get all data](#example-1)  
+    - [Example 2: Get data to connect to FTP from Example 1](#example-2)  
+    - [Example 3: Get data to connect to FTP](#example-3)  
+    - [Example 4: Get data to connect to FTP ignoring comments](#example-4)  
+    - [Example 5: Loop through all file to be uploaded](#example-5)  
 
 # Description
 _Lorem ipsum_
