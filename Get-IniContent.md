@@ -38,7 +38,7 @@ Ideally this would be a path to a file with the INI extension.
 **Type:** String
 
 _This parameter must be provided. The value cannot be empty or null and must be pointing to an existing file._
-_The path is tested with `Test-Path $_`_
+_The path is tested with_ `Test-Path $_`
  
 This parameter can be provided over the pipeline:  
 `$ArrayOfIniContent = Get-ChildItem c:\sample\*.ini | Get-IniContent`
