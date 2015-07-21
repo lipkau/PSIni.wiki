@@ -1,5 +1,20 @@
-# Description
+# Table of Contents  
+* [Description](#description)  
+* [Usage](#usage)  
+  + [Parameters](#parameters)  
+    - [FilePath](#filepath)  
+	- [CommentChar](#commentchar)  
+	- [IgnoreComments](#ignorecomments)  
+  + [Alias](#alias)  
+  + [Examples](#examples)  
+    - [Example 1](#example1)  
+    - [Example 2](#example2)  
+    - [Example 3](#example3)  
+    - [Example 4](#example4)  
+    - [Example 5](#example5)  
 
+# Description
+_Lorem ipsum_
 
 # Usage
 ## Parameters
