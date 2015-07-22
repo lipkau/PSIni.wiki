@@ -104,7 +104,7 @@ mode = passive
 
 --**FILE 2:** transfer.ini--
 
-```PowerShell
+```INI
 [upload]
 files = index.html,styles.css,script.js  
 overwrite = true  
