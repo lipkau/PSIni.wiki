@@ -33,16 +33,16 @@ This is illustrated in [Example 2: Get data to connect to FTP from Example 1](#e
 # Usage
 ## Parameters
 ### FilePath
-This parameters describes the path of the file to be read.
+This parameter describes the path of the file to be read.
 Ideally this would be a path to a file with the INI extension.
 **Type:** String
 
-_This parameter must be provided. The value cannot be empty or null and must be pointing to an existing file._
+_This parameter must be provided. The value cannot be empty or null. If the path points to a non-existent file, an empty ini object will be returned._
 _The path is tested with_ `Test-Path $_`
  
 This parameter can be provided over the pipeline:  
 ```PowerShell
-$ArrayOfIniContent = Get-ChildItem c:\sample\*.ini | Get-IniContent
+$IniContent = Get-ChildItem c:\sample\*.ini | Get-IniContent
 ```
 
 >      Name                           Value                                                  
@@ -57,7 +57,7 @@ This parameters specifies what characters characterize a comment line.
 
 _By default a semicolon is used `;`. This can be extended or overwritten._
 
-Reading a INI file which used `#` as comment character:  
+Reading a INI file that uses `#` as comment character:  
 
 ```PowerShell
 Get-IniContent -FilePath "C:\sample\config.ini" -CommentChar @("#")
@@ -83,7 +83,7 @@ Get-IniContent -FilePath "C:\sample\config.ini" -IgnoreComments
 >       Key2                           Bar           
 
 ## Alias
-By default the Module provides an alias `Get-INI` for the function.
+By default the Module provides an alias `gic` for the function.
 
 ## Examples
 This section uses these two INI files:
@@ -191,4 +191,4 @@ Loop through all file to be uploaded
 
 >     Upload: index.html  
 >     Upload: styles.css  
->     Upload: script.js  
+>     Upload: script.js
