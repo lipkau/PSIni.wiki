@@ -4,4 +4,4 @@ Here you will find detailed information and examples about how to use the PsIni 
 
 Each page has examples provided to explain usage of each function:
 
-[[Get Ini Content]] shows how to read the contents of an ini file into an ordered dictionary.
+[[Get-IniContent]] shows how to read the contents of an ini file into an ordered dictionary.
